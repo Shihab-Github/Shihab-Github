@@ -11,7 +11,7 @@ Software Engineer with 10+ years of experience architecting and developing scala
 
 ## Technical Skills
 
--   **Languages:** JavaScript, TypeScript
+-   **Languages:** JavaScript, Node
 -   **Frontend:** React, Next.js, Vue.js
 -   **Frontend Architecture:** Micro Frontends, reusable component
     architecture, application modernization
