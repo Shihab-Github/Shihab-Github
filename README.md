@@ -74,8 +74,8 @@ Software Engineer with 10+ years of experience architecting and developing scala
 
 | Role | Company | Technical Focus |
 |---|---|---|
-| **Software Engineer** | innoscripta | React, TypeScript, Rsbuild, Micro Frontend Architecture |
-| **Software Engineering Specialist** | Dassault Systèmes | React, TypeScript, DELMIA, 3DEXPERIENCE |
+| **Software Engineer** | Innoscripta Group | React, TypeScript, Rsbuild, Module Federation |
+| **Software Engineering Specialist** | Dassault Systèmes | React, TypeScript, GraphQL, JavaScript |
 | **Frontend Engineer** | respond.io | Vue.js 2/3, JavaScript, Frontend Architecture, TDD |
 | **Frontend Engineer** | SOCAR Malaysia | Next.js, React, TypeScript, Vue.js Migration, TDD |
 | **Frontend Engineer** | Bongo | React, JavaScript, HLS, Widevine DRM, Payment Integrations, Tizen SDK |
