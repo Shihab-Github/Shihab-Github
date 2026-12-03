@@ -70,32 +70,16 @@ Software Engineer with 10+ years of experience architecting and developing scala
 -   Debugging, root-cause analysis, and production issue resolution
 -   Performance, reliability, and application stability
 
-## Experience
+## Professional Experience
 
-  -----------------------------------------------------------------------
-  Role                    Company                 Focus
-  ----------------------- ----------------------- -----------------------
-  Software Engineer       innoscripta             React, TypeScript,
-                                                  Rsbuild, Micro
-                                                  Frontends
-
-  Software Engineering    Dassault Systèmes       React, TypeScript,
-  Specialist                                      DELMIA, 3DEXPERIENCE
-
-  Frontend Engineer       respond.io              Vue 2 to Vue 3
-                                                  migration, frontend
-                                                  architecture, TDD
-
-  Frontend Engineer       SOCAR Malaysia          Next.js, TypeScript,
-                                                  Vue migration, TDD
-
-  Frontend Engineer       Bongo                   React, HLS, DRM,
-                                                  payments, Tizen
-
-  Software Engineer       Kaz Software            Reporting systems,
-                                                  configuration
-                                                  management, debugging
-  -----------------------------------------------------------------------
+| Role | Company | Technical Focus |
+|---|---|---|
+| **Software Engineer** | innoscripta | React, TypeScript, Rsbuild, Micro Frontend Architecture |
+| **Software Engineering Specialist** | Dassault Systèmes | React, TypeScript, DELMIA, 3DEXPERIENCE |
+| **Frontend Engineer** | respond.io | Vue.js 2/3, JavaScript, Frontend Architecture, TDD |
+| **Frontend Engineer** | SOCAR Malaysia | Next.js, React, TypeScript, Vue.js Migration, TDD |
+| **Frontend Engineer** | Bongo | React, JavaScript, HLS, Widevine DRM, Payment Integrations, Tizen SDK |
+| **Software Engineer** | Kaz Software | JavaScript, Configuration Management, Reporting Systems, Debugging |
 
 ## GitHub
 
