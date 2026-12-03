@@ -2,7 +2,7 @@
 
 ### Product Minded Software Engineer \| React · TypeScript · JavaScript
 
-Software Engineer with 10+ years of experience architecting and developing scalable enterprise applications and SaaS platforms. Specialized in React, Next.js, TypeScript, JavaScript and modern frontend architectures, including Micro Frontends. Experienced in designing modular systems, modernizing legacy applications, optimizing application performance, building reusable component architectures and delivering maintainable, high-quality software. Strong focus on software engineering best practices, system scalability, code quality and engineering efficiency.
+Software Engineer with 10+ years of experience architecting and developing scalable enterprise applications and SaaS platforms. Specialized in React, Next.js, TypeScript, JavaScript and modern frontend architectures, including Micro Frontends. Experienced in designing modular systems, modernizing legacy applications and optimizing application performance. Product-minded engineer who bridges the gap between technology and business, translating complex user needs into intuitive product experiences. Passionate about understanding customer problems, shaping product solutions and leveraging engineering to deliver meaningful business value.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shihab--Github-181717?logo=github)](https://github.com/Shihab-Github)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/raza-shihab-mahbub-730b90a2/)
