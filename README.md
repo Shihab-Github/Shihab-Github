@@ -1,6 +1,6 @@
 # Raza Shihab Mahbub
 
-### Software Engineer \| React · TypeScript · JavaScript
+### Product Minded Software Engineer \| React · TypeScript · JavaScript
 
 Software Engineer with 10+ years of experience architecting and developing scalable enterprise applications and SaaS platforms. Specialized in React, Next.js, TypeScript, JavaScript and modern frontend architectures, including Micro Frontends. Experienced in designing modular systems, modernizing legacy applications, optimizing application performance, building reusable component architectures and delivering maintainable, high-quality software. Strong focus on software engineering best practices, system scalability, code quality and engineering efficiency.
 
@@ -74,7 +74,7 @@ Software Engineer with 10+ years of experience architecting and developing scala
 
 | Role | Company | Technical Focus |
 |---|---|---|
-| **Software Engineer** | Innoscripta Group | React, TypeScript, Rsbuild, Module Federation |
+| **Product minded Software Engineer** | Innoscripta Group | React, TypeScript, Rsbuild, Module Federation |
 | **Software Engineering Specialist** | Dassault Systèmes | React, TypeScript, GraphQL, JavaScript |
 | **Frontend Engineer** | respond.io | Vue.js 2/3, JavaScript, Frontend Architecture, TDD |
 | **Frontend Engineer** | SOCAR Malaysia | Next.js, React, TypeScript, Vue.js Migration, TDD |
