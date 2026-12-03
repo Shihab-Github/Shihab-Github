@@ -2,10 +2,7 @@
 
 ### Software Engineer \| React · TypeScript · JavaScript
 
-I'm a software engineer with 10+ years of experience building enterprise
-applications, SaaS products, and web experiences. My work focuses on
-frontend engineering, application architecture, legacy modernization,
-and building maintainable user interfaces.
+Software Engineer with 10+ years of experience architecting and developing scalable enterprise applications and SaaS platforms. Specialized in React, Next.js, TypeScript, JavaScript and modern frontend architectures, including Micro Frontends. Experienced in designing modular systems, modernizing legacy applications, optimizing application performance, building reusable component architectures and delivering maintainable, high-quality software. Strong focus on software engineering best practices, system scalability, code quality and engineering efficiency.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shihab--Github-181717?logo=github)](https://github.com/Shihab-Github)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/raza-shihab-mahbub-730b90a2/)
