@@ -1,6 +1,6 @@
 # Raza Shihab Mahbub
 
-### Product Minded Software Engineer \| React · TypeScript · JavaScript
+### Product Minded Software Engineer \| React · Node · JavaScript
 
 Software Engineer with 10+ years of experience architecting and developing scalable enterprise applications and SaaS platforms. Specialized in React, Next.js, TypeScript, JavaScript and modern frontend architectures, including Micro Frontends. Experienced in designing modular systems, modernizing legacy applications and optimizing application performance. Product-minded engineer who bridges the gap between technology and business, translating complex user needs into intuitive product experiences. Passionate about understanding customer problems, shaping product solutions and leveraging engineering to deliver meaningful business value.
 
