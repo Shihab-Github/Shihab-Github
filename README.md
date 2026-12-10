@@ -30,7 +30,15 @@ Software Engineer with 10+ years of experience architecting and developing scala
     TypeScript, and Rsbuild.
 -   Established modular frontend patterns to support code reuse, module
     integration, maintainability, and independent feature development.
+    
+### Backend & Distributed Systems
 
+-   Engineered backend services and HTTP APIs in Go supporting concurrent processing workflows and distributed service architectures.
+-   Built data and messaging pipelines using PostgreSQL, Redis, and RabbitMQ for reliable storage, caching, and asynchronous background            workloads.
+-   Applied scalability and resilience patterns—including goroutine concurrency, load balancing, horizontal scaling, and fault-tolerant            service communication.
+-   Set up GitHub Actions CI workflows with containerized dependencies (Redis and PostgreSQL) to automate builds and test suites on push.
+
+  
 ### Enterprise Application Modernization
 
 -   Worked on migrating DELMIA's legacy Quintiq workforce-planning
