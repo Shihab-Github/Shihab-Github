@@ -1,6 +1,6 @@
 # Hi, I'm Shihab 👋
 
-Frontend engineer in Germany, growing into fullstack and applied AI engineering.
+Fullstack engineer in Germany, growing into applied AI engineering.
 
 ## What I'm building now
 
