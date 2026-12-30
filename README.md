@@ -1,43 +1,23 @@
-# Raza Shihab Mahbub
+# Hi, I'm Shihab 👋
 
-### Product Minded Software Engineer \| React· GO · Node · JavaScript
+Frontend engineer in Germany, growing into fullstack and applied AI engineering.
 
-Software Engineer with 10+ years of experience architecting and developing scalable enterprise applications and SaaS platforms. Specialized in React, Next.js, TypeScript, JavaScript and modern frontend architectures, including Micro Frontends. Experienced in designing modular systems, modernizing legacy applications and optimizing application performance. Product-minded engineer who bridges the gap between technology and business, translating complex user needs into intuitive product experiences. Passionate about understanding customer problems, shaping product solutions and leveraging engineering to deliver meaningful business value.
+## What I'm building now
 
-[![GitHub](https://img.shields.io/badge/GitHub-Shihab--Github-181717?logo=github)](https://github.com/Shihab-Github)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/raza-shihab-mahbub-730b90a2/)
+**[issue-triage](https://github.com/shihab-github/issue-triage)** is an LLM-powered GitHub issue triage service. It labels issues as bug, feature or question, suggests possible duplicates, and drafts replies. The AI proposes and a maintainer approves.
 
-------------------------------------------------------------------------
+- **Go backend** with a signed webhook receiver. It verifies an HMAC-SHA256 signature in constant time and uses the delivery ID so a redelivered event is stored only once.
+- **Postgres with pgvector** for storage and duplicate search, using embeddings from Amazon Bedrock (Titan Text Embeddings V2).
+- **Evaluation first.** I wrote a labeled test set and measured the classifier: 79% accuracy on the dev set and 73% on a held-out test set. I also reviewed 50 issue pairs to choose a duplicate-suggestion threshold. Those pair labels were made by an LLM, not a human maintainer, and the repo says so.
+- **React and TypeScript dashboard** for maintainers (my own work).
 
-## Technical Skills
+## What I'm learning, in this order
 
--   **Languages:** JavaScript, Node, GO
--   **Frontend:** React, Next.js, Vue.js
--   **Frontend Architecture:** Micro Frontends, reusable component
-    architecture, application modernization
--   **Build & Tooling:** Rsbuild
--   **Backend & Runtime:** Node.js
--   **Infrastructure & Containers:** Docker
--   **Testing:** Unit testing, Test-Driven Development (TDD)
--   **Additional Experience:** AI agents, proprietary JavaScript
-    libraries and platform APIs
+Redis queue and worker with retries and idempotency, then securing LLM apps (prompt injection), observability, Docker and Cloud Run on GCP, Kubernetes, cost reduction, and self-hosting a model.
 
-## Selected Technical Work
+## Tech
 
-### Micro Frontend Architecture
-
--   Contributed to building **10 micro frontend modules** using React,
-    TypeScript, and Rsbuild.
--   Established modular frontend patterns to support code reuse, module
-    integration, maintainability, and independent feature development.
-    
-### Backend & Distributed Systems
-
--   Engineered backend services and HTTP APIs in Go supporting concurrent processing workflows and distributed service architectures.
--   Built data and messaging pipelines using PostgreSQL, Redis, and RabbitMQ for reliable storage, caching, and asynchronous background            workloads.
--   Applied scalability and resilience patterns—including goroutine concurrency, load balancing, horizontal scaling, and fault-tolerant            service communication.
--   Set up GitHub Actions CI workflows with containerized dependencies (Redis and PostgreSQL) to automate builds and test suites on push.
-
+Go · TypeScript · React · Next.js · NestJS · PostgreSQL · pgvector · Docker · AWS Bedrock
   
 ### Enterprise Application Modernization
 
@@ -45,19 +25,6 @@ Software Engineer with 10+ years of experience architecting and developing scala
     application to a SaaS architecture.
 -   Used React, TypeScript, and Dassault Systèmes' proprietary
     JavaScript libraries within the 3DEXPERIENCE ecosystem.
-
-### Frontend Framework Migration
-
--   Migrated a production web application from Vue 2 to Vue 3.
--   Refactored components, directives, and API integrations to align
-    with Vue 3 conventions and improve application maintainability.
-
-### Next.js and TypeScript Migration
-
--   Led the migration of a legacy Vue 2 web application to Next.js and
-    TypeScript.
--   Collaborated on a modernized interface that contributed to a **30%
-    increase in MRR**.
 
 ### Video Streaming & Platform Integrations
 
